@@ -6,6 +6,6 @@ Here a simple example with 2 OpenERP instances:
 
 @Inst1= Ooor.new({:url => 'http://localhost:8069/xmlrpc', :database => 'base_inst1', :username => 'admin', :password => 'admin', :scope_prefix => 'Inst1'})@
 @Inst2= Ooor.new({:url => 'http://localhost:8069/xmlrpc', :database => 'base_inst2', :username => 'admin', :password => 'admin', :scope_prefix => 'Inst2'})@
-@Inst2ProductProduct.find(:all, :fields=>['name', 'categ_id']).each{|inst1_product| Inst1ProductProduct.create(:name=>inst1_product.name, :categ_id=>1)}@
+Inst2::ProductProduct.find(:all, :fields=>['name', 'categ_id']).each{|inst1_product| Inst1::ProductProduct.create(:name=>inst1_product.name, :categ_id=>1)}@
 
 Of course you can do more conversion operations than that, I assume you get the idea.
