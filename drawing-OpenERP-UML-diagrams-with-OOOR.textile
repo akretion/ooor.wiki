@@ -1,4 +1,8 @@
 OOOR makes it trivial to draw UML diagrams of OpenERP.
+
+see an example here: [[http://www.akretion.com/en/blog/2010/01/18/introducing-ooor---openobject-on-rails-drivingrequesting-your-openerp-became-a-child-play/]]
+[[http://docs.google.com/File?id=ajb639cjf9fb_26f9zmx4dz_b]]
+
 It will print the UML for all the requested class and connex classes that are in the list of Ooor loaded models (all connex classes if you started Ooor with no restriction to custom set of models). It is optimized to reuse edges for reverse relations (ex o2n and m2o), just tweaking the edge label to explicit it. So it's optimized for readability.
 
 ###API:
@@ -14,6 +18,7 @@ will print the UML of all classes loaded in first place the Ooor instance (not t
 
 options:
 :detailed - true by default, if a list of class is given; if true, it will print the class fields
+:nodetail - use this option to skip the Object non relational fields list (a lot easier to read), ex:  UML.print_uml([SaleOrder, StockMove], :nodetail)
 :all - if specified all models in the Ooor instance are loaded and detailed is set to false unless the explicitly set to true
 
 ex: SaleOrder.print_uml(:all, :detailed)
