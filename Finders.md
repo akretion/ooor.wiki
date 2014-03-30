@@ -29,7 +29,7 @@ ResCountry.all
 ```
 
 ```ruby
-ResCountry.where(:code => 'DE').first
+ResCountry.where(:code => 'FR').first
 ResCountry.offset(10).limit(2).all
-ResCountry.context(:lang => 'de_DE').first
+ResCountry.context(:lang => 'pt_BR').first
 ```
