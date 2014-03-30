@@ -1,4 +1,5 @@
 ## Common
+The endpoint services in Common are generic OpenERP server utilities not bound to any database
 
 * login
 * logout
@@ -25,6 +26,7 @@
 
 
 ## DB (Database)
+Used to manage databases
 
 * get_progress
 * drop
@@ -41,10 +43,12 @@
 * duplicate_database
 
 ## Object
+Once you are authenticated to a specific database you can do CRUD and invoke methods upon the OpenERP business objects using the Object service.
 
 See other wiki pages
 
 ## Report
+The Report services are dedicated to printing reports. You can eventually trigger a report computation and return immediately and download the report a few tenths of seconds layer when it's ready.
 
 * report
 * report_get
