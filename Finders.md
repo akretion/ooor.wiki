@@ -2,7 +2,9 @@ Basic finders:
 
 ```ruby
 ProductProduct.find 1
+#=> <ProductProduct id: 1 ...
 ProductProduct.find [1,2]
+#=> [<ProductProduct id: 1 ..., <ProductProduct id: 2
 ProductProduct.find [1]
 ProductProduct.find :all
 ProductProduct.find :last
