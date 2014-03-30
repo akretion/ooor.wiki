@@ -6,7 +6,7 @@ Since then, Ooor 2.x has been taking advantage of this JSON-RPC 2 protocol, usin
 
 ## The Connection concept
 
-So basically Ooor uses a **connection** to OpenERP and that connection is using JSON as the transport layer on OpenERP v7+ and falls back to XML/RPC on OpenERP 6.1.
+So basically Ooor uses a TCP socket **connection** to OpenERP and that connection is using JSON as the transport layer on OpenERP v7+ and falls back to XML/RPC on OpenERP 6.1.
 For most of the webservices, a connection is bound to:
 
 * an OpenERP server URL
