@@ -16,7 +16,7 @@ For most of the webservices, a connection is bound to:
 
 ## The Session concept
 
-But OpenERP v8 pushed the web layer further: OpenERP v8 has been extending the usage of HTTP sessions. Specifically, in OpenERP v8, it's really supported use case that **2 different users use the same OpenERP connections but a different session!**
+But OpenERP v8 pushed the web layer further: OpenERP v8 has been extending the usage of HTTP sessions. Indeed, OpenERP v8 really supports the use case where **2 different users use the same OpenERP connections but a different session!**
 This typically happens when 2 anonymous users Alice and Bob use OpenERP e-commerce and each have their own shopping cart and place their own anonymous orders eventually.
 
 This is a very great advance in OpenERP but forced use to review Ooor architecture extensively in Ooor 2.x. Basically we couldn't consider that say a SaleOrder proxy was exactly the same proxy for Alice and Bob anonymous users. We had to keep track that Alice and Bob were in fact using different sessions and forward that information to OpenERP properly so that when Alice requests its list of anonymous sale orders she won't see the Bob's orders.
