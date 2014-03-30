@@ -1,3 +1,5 @@
+## Finders
+
 Basic finders:
 
 ```ruby
