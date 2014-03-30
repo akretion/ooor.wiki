@@ -1,6 +1,6 @@
 ## Considerations about transport protocols and performance
 
-Traditionally OpenERP clients have been using XML/RPC as a transport protocol. But since OpenERP v7 and the predominance of the OpenERP web-client, OpenERP got a very good JSON-RPC 2 transport layer to support the Ajax requests of the web-client.
+Traditionally OpenERP clients have been using XML/RPC as a transport protocol. But since OpenERP v7 and the supremacy of the OpenERP web-client, OpenERP got a very good JSON-RPC 2 transport layer to support the Ajax requests of the web-client.
 
 Since then, Ooor 2.x has been taking advantage of this JSON-RPC 2 protocol, using the Ruby Faraday gem (same plugable architecture as Rack). Using JSON has proved to be 10x faster than XML-RPC! Hence Ooor 2.x is 10x faster than Ooor 1.x when the speed isn't bound to OpenERP itself. This also enabled us to deprecate the jooor gem acceleration layer used on JRuby, for instance in Terminatooor to get better performance using a Java XML/RPC implementation. the JSON gem is optimized in JRuby out of the box and performance is great better on JRuby seamlessly now.
 
