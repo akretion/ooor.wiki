@@ -1,0 +1,1 @@
+Ooor emulates the surface ActiveRecord API to deal with OpenERP associations.
