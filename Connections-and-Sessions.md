@@ -6,8 +6,8 @@ Since then, Ooor 2.x has been taking advantage of this JSON-RPC 2 protocol, usin
 
 ## The Connection concept
 
-So basically Ooor uses a TCP socket **connection** to OpenERP and that connection is using JSON as the transport layer on OpenERP v7+ and falls back to XML/RPC on OpenERP 6.1.
-For most of the webservices, a connection is bound to:
+So basically Ooor uses a TCP socket connection to OpenERP and that connection is using JSON as the transport layer on OpenERP v7+ and falls back to XML/RPC on OpenERP 6.1.
+For most of the webservices, a [Connection](https://github.com/akretion/ooor/blob/master/lib/ooor/connection.rb) is bound to:
 
 * an OpenERP server URL
 * a database
@@ -20,3 +20,16 @@ But OpenERP v8 pushed the web layer further: OpenERP v8 has been extending the u
 This typically happens when 2 anonymous users Alice and Bob use OpenERP e-commerce and each have their own shopping cart and place their own anonymous orders eventually.
 
 This is a very great advance in OpenERP but forced use to review Ooor architecture extensively in Ooor 2.x. Basically we couldn't consider that say a SaleOrder proxy was exactly the same proxy for Alice and Bob anonymous users. We had to keep track that Alice and Bob were in fact using different sessions and forward that information to OpenERP properly so that when Alice requests its list of anonymous sale orders she won't see the Bob's orders.
+
+This is where we introduced the concept of [Session](https://github.com/akretion/ooor/blob/master/lib/ooor/session.rb). As you can see in the code, a session is just a wrapper around a connection, using Ruby "delegator" framework to delegate its job to the connection and having just some session data that is usually mapped to web HTTP session of the user, that is for instance the cookie session in Rails.
+
+## Session and business object proxies
+
+You have probably seen that Ooor creates proxies for OpenERP business objects, like ProductProduct ResCountry, SaleOrder...
+
+But these proxies are "global" proxies that you can use only if you don't care about web sessions. For instance in some console adminitration script or in some TerminatOOOR data importation script, you don't care about web sessions for different users and this is perfectly fine to use these proxies.
+
+Now, in a web application, for instance a Rails application, you probably want that a web users seamlessly map to an OpenERP user, in the proper database. And even in the case of anonymous users you may want that OpenERP treats them as different users.
+
+To achieve that, you should not use these global proxies.
+Instead, you should create a proper Session for each web user and use the proxies attached to these sessions. Fortunately Ooor makes this easy.
