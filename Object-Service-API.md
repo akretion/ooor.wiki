@@ -43,7 +43,7 @@ ResCountry.context(:lang => 'pt_BR').first
 
 ## Workflow
 
-## 'Onchange' events
+## 'onchange' events
 
 ## Arbitrary methods
 
