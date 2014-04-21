@@ -35,3 +35,16 @@ ResCountry.where(:code => 'FR').first
 ResCountry.offset(10).limit(2).all
 ResCountry.context(:lang => 'pt_BR').first
 ```
+
+## CRUD / Persistence
+
+
+## Search
+
+## Workflow
+
+## 'Onchange' events
+
+## Arbitrary methods
+
+## Reports
