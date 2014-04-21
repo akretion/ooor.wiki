@@ -1,6 +1,6 @@
 ## Finders
 
-Basic finders:
+### Basic finders
 
 ```ruby
 ProductProduct.find 1
@@ -13,7 +13,7 @@ ProductProduct.find :last
 ProductProduct.find :first
 ```
 
-OpenERP domain support (same as OpenERP):
+### OpenERP domain support (same as OpenERP)
 
 ```ruby
 ResPartner.find(:all, :domain=>[['supplier', '=', 1],['active','=',1]])
@@ -22,7 +22,7 @@ ResPartner.find(:all, :domain=>[['supplier', '=', 1],['active','=',1]])
 ProductProduct.find(:all, :domain=>[['categ_id','=',1],'|',['name', '=', 'PC1'],['name','=','PC2']])
 ```
 
-Relational Algebra emulation:
+Relational Algebra emulation (see http://www.slideshare.net/brynary/arel-ruby-relational-algebra)
 
 ```ruby
 ResCountry.first
