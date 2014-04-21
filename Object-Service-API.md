@@ -22,7 +22,8 @@ ResPartner.find(:all, :domain=>[['supplier', '=', 1],['active','=',1]])
 ProductProduct.find(:all, :domain=>[['categ_id','=',1],'|',['name', '=', 'PC1'],['name','=','PC2']])
 ```
 
-Relational Algebra emulation (see http://www.slideshare.net/brynary/arel-ruby-relational-algebra)
+### Relational Algebra emulation
+(see http://www.slideshare.net/brynary/arel-ruby-relational-algebra)
 
 ```ruby
 ResCountry.first
