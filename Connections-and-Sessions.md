@@ -27,7 +27,7 @@ This is where we introduced the concept of [Session](https://github.com/akretion
 
 You have probably seen that Ooor creates proxies for OpenERP business objects, like ProductProduct ResCountry, SaleOrder...
 
-But these proxies are "global" proxies that you can use only if you don't care about web sessions. For instance in some console adminitration script or in some TerminatOOOR data importation script, you don't care about web sessions for different users and this is perfectly fine to use these proxies.
+But these proxies are "global" proxies that you can use only if you don't care about web sessions. For instance in some console administration script or in some TerminatOOOR data importation script, you don't care about web sessions for different users and this is perfectly fine to use these proxies.
 
 Now, in a web application, for instance a Rails application, you probably want that a web users seamlessly map to an OpenERP user, in the proper database. And even in the case of anonymous users you may want that OpenERP treats them as different users.
 
