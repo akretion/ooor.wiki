@@ -17,7 +17,7 @@ A good way to start playing with OOOR is inside the console, using:
     $ ruby script/console #or jruby script/console on JRuby of course
 
 Note: when boostraping Ooor in a Rails application, the default Ooor instance is stored in the Ooor.default_ooor variable.
-So for instance you can know all loaded models doing Ooor.default_ooor variable.loaded_models; this is used by [OooREST](http://github.com/rvalyi/ooorest) to register all the REST controllers.
+So for instance you can know all loaded models doing Ooor.default_ooor variable.loaded_models; this is used by [OooREST](https://github.com/akretion/ooorest) to register all the REST controllers.
 
 Enabling REST HTTP routes to your OpenERP models:
-The REST Controller layer of OOOR has been moved as a thin separate gem called [OooREST](http://github.com/rvalyi/ooorest).
+The REST Controller layer of OOOR has been moved as a thin separate gem called [OooREST](https://github.com/akretion/ooorest).
