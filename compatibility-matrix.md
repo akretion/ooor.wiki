@@ -1,11 +1,9 @@
 ## OpenERP / Odoo versions:
 
-* 6.1
+* 6.1 (Ooor 1.9.2 is the last compatible version)
 * 7.0
 * 8.0
 * 9.0
-
-for versions OpenERP 5.0 and 6.0, you should use Ooor 1.9.2 which is the last compatible version
 
 ## Rails / Active Model versions:
 
@@ -13,3 +11,4 @@ for versions OpenERP 5.0 and 6.0, you should use Ooor 1.9.2 which is the last co
 * 4.0
 * 4.1
 * 4.2
+* not battle tested on Rails 5 yet
