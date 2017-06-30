@@ -1,6 +1,6 @@
 ## Odoo versions:
 
-* 6.1 (Ooor 1.9.2 is the last compatible version)
+* 6.1 (Ooor 1.9.2 is the last compatible version using XMLRPC instead of JSONRPC)
 * 7.0
 * 8.0
 * 9.0
