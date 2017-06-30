@@ -6,7 +6,7 @@
 * 9.0
 * 10.0
 
-## Rails / Active Model versions:
+## Rails / ActiveModel versions:
 
 * 3.2+
 * 4.x
